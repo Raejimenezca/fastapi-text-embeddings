@@ -1,0 +1,6 @@
+Test FastAPI
+
+# python3 -m venv .venv
+# source .venv/bin/activate
+# Para correr en local: fastapi dev main.py
+# http://127.0.0.1:8000/items/5?q=somequery
